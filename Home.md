@@ -18,10 +18,13 @@ Way down we go 🔥🔥🔥
 * View and listen to music.
 * Upload your own.
 * Upload profile picture, and bio.
+* Newsletter system
+
 
 ## In the future, I want to add
-* Newsletter system
 * Use prepared statements
 * Creating more databases
 * Fully mobile responsivity
 * Material design
+
+***
