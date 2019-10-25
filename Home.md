@@ -1,7 +1,6 @@
 # Welcome to the myMusic wiki! 
 
-Hi, I'm Adam from 🇭🇺, I'm creating this web app for a school project.
-Way down we go 🔥🔥🔥
+Hi, I'm Adam from 🇭🇺, I'm creating this web app for a school project. 🔥🔥🔥
 
 ## This is a web app, where you will be able to:
 * Registrate, create your own profile.
