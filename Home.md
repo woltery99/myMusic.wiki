@@ -1,3 +1,5 @@
+![myMusic](https://umzlqq.sn.files.1drv.com/y4m6xHjkEXmqAI5yUHXXKB3w9LmmzdakGn1GE_Dqzsr2cQLPD7sCXXXqeFJDAgK0IVvfMbesx77_YBJ9gBwqzaSTPKuKTHtQRJAtrEdFSKMlMRk_gjF9lNhwQrqSolmLFTAuV7WFS-GtPe02KZF45esAUp1d4DtZRlJB8NU-FKrnSA1IyJ5wBduzpFysKdStQ0kpuAfwlHH1N4ShtgJWH5nVQ?width=660&height=555&cropmode=none)
+
 # Welcome to the myMusic wiki! 
 
 Hi, I'm Adam from 🇭🇺, I'm creating this web app for a school project. 🔥🔥🔥
