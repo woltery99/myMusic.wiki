@@ -15,7 +15,7 @@ Hi, I'm Adam from 🇭🇺, I'm creating this web app for a school project. 🔥
 * Like, share music.
 * Upload profile picture, and bio.
 
-## At moment you are able to:
+## At the moment you are able to:
 * Registrate, create your own profile.
 * Login, with your account.
 * View and listen to music.
