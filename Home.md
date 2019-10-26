@@ -23,6 +23,7 @@ Hi, I'm Adam from 🇭🇺, I'm creating this web app for a school project. 🔥
 * Upload profile picture, and bio.
 * Newsletter system
 
+## Managed to clear my file structure, now the folders are cleaner.
 
 ## In the future, I want to add
 * Use prepared statements
