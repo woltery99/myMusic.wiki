@@ -2,7 +2,7 @@
 
 ![mockup2](https://t8zlqq.sn.files.1drv.com/y4mySFxj_dDxjYpK4SCeVJLi5XQuT032gjIEjN5KSNrz2F28LcF99QCurpREy1CGNlANkmUUrc-V1tqlDY-U5zlVwWeY90LpFW8lNr6S2Zi5_CfravRonGcaqCc0HINDTh5jsA8IM81NbIqfL0J9iAoZoSQjpTiGeDgVxLe4PKfHBh-eB_-R6y0WqD_F16MhzcZgioyuO9H7kQR3Zreq3J9kQ?width=660&height=371&cropmode=none)
 
-# Welcome to the myMusic wiki! 
+# Welcome to the myMusic wiki!!
 
 Hi, I'm Adam from 🇭🇺, I'm creating this web app for a school project. 🔥🔥🔥
 
