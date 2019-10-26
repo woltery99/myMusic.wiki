@@ -6,6 +6,8 @@
 
 Hi, I'm Adam from 🇭🇺, I'm creating this web app for a school project. 🔥🔥🔥
 
+_All rights reserved to the respective artists and parties. Support the artists. No copyright infringement intended for music ,for promotional purposes only,all rights reserved to their respective owners._
+
 ## This is a web app, where you will be able to:
 * Registrate, create your own profile.
 * Login, with your account.
