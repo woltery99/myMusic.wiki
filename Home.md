@@ -24,6 +24,7 @@ _All rights reserved to the respective artists and parties. Support the artists.
 ## At the moment you are able to:
 * Registrate, create your own profile.
 * Login, with your account.
+* Change between night and normal view mode.
 * View and listen to music.
 * Upload your own.
 * Upload profile picture, and bio.
