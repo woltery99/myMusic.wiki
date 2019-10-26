@@ -15,6 +15,10 @@ Hi, I'm Adam from 🇭🇺, I'm creating this web app for a school project. 🔥
 * Like, share music.
 * Upload profile picture, and bio.
 
+## Screenshots from the application.
+
+![pic](https://media.giphy.com/media/VhcFrMki8F7qX5HYlj/giphy.gif)
+
 ## At the moment you are able to:
 * Registrate, create your own profile.
 * Login, with your account.
