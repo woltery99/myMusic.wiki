@@ -19,6 +19,8 @@ _All rights reserved to the respective artists and parties. Support the artists.
 
 ## Screenshots from the application.
 
+![profile](https://media.giphy.com/media/h2ZXQKf8wlHrEavRuW/giphy.gif)
+
 ![pic](https://media.giphy.com/media/VhcFrMki8F7qX5HYlj/giphy.gif)
 
 ## At the moment you are able to:
