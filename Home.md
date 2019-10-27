@@ -37,7 +37,10 @@ _All rights reserved to the respective artists and parties. Support the artists.
 * Newsletter system
 
 ## Updates
-*  ###  Re structured the folders, not it is much cleaner 
+
+*  Re structured the folders, not it is much cleaner.
+*  Seperated the css to components, easier to maintain, and update them.
+
 
 ## In the future, I want to add
 * Use prepared statements
