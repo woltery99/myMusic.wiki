@@ -19,7 +19,11 @@ _All rights reserved to the respective artists and parties. Support the artists.
 
 ## Screenshots from the application.
 
+### Profile section at moment
+
 ![profile](https://media.giphy.com/media/h2ZXQKf8wlHrEavRuW/giphy.gif)
+
+### Main section at moment
 
 ![pic](https://media.giphy.com/media/VhcFrMki8F7qX5HYlj/giphy.gif)
 
