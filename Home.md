@@ -36,7 +36,8 @@ _All rights reserved to the respective artists and parties. Support the artists.
 * Upload profile picture, and bio.
 * Newsletter system
 
-## Managed to clear my file structure, now the folders are cleaner.
+## Updates
+*  ###  Re structured the folders, not it is much cleaner 
 
 ## In the future, I want to add
 * Use prepared statements
