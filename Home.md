@@ -40,10 +40,12 @@ _All rights reserved to the respective artists and parties. Support the artists.
 
 *  Re structured the folders, not it is much cleaner.
 *  Seperated the css to components, easier to maintain, and update them.
+*  Added protection againts escape characters into the input fields.
 
 
 ## In the future, I want to add
 * Use prepared statements
+* If you forgot your password, the app will send you an email to your email address, with your password.
 * Creating more databases
 * Fully mobile responsivity
 * Material design
