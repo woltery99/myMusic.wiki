@@ -19,6 +19,10 @@ _All rights reserved to the respective artists and parties. Support the artists.
 
 ## Screenshots from the application.
 
+### Login screen
+
+![loginscreen](https://media.giphy.com/media/efUxxc7Mx3IcEkfeGi/giphy.gif)
+
 ### Profile section at moment
 
 ![profile](https://media.giphy.com/media/h2ZXQKf8wlHrEavRuW/giphy.gif)
