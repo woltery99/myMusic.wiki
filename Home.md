@@ -56,5 +56,5 @@ _All rights reserved to the respective artists and parties. Support the artists.
 * Creating more databases
 * Fully mobile responsivity
 * Material design
-
+* Admin page with authentication, using headers. In the admin page you can delete from the database.
 ***
