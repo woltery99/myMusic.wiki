@@ -57,4 +57,6 @@ _All rights reserved to the respective artists and parties. Support the artists.
 * Fully mobile responsivity
 * Material design
 * Admin page with authentication, using headers. In the admin page you can delete from the database.
+  Also, when a user uploads a music, a moderator will have to approve it. (me)
+
 ***
