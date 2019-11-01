@@ -35,6 +35,7 @@ _All rights reserved to the respective artists and parties. Support the artists.
 ![audiobar](https://media.giphy.com/media/ZD2KmqGC77DbOyfPlo/giphy.gif)
 
 ## At the moment you are able to:
+
 * Registrate, create your own profile.
 * Login, with your account.
 * Change between night and normal view mode.
@@ -48,11 +49,12 @@ _All rights reserved to the respective artists and parties. Support the artists.
 *  Re structured the folders, not it is much cleaner.
 *  Seperated the css to components, easier to maintain, and update them.
 *  Added protection againts escape characters into the input fields.
+*  Used prepared statements
+*  If you forgot your password, the app will send you an email to your email address, with your password.
 
 
 ## In the future, I want to add
-* Use prepared statements
-* If you forgot your password, the app will send you an email to your email address, with your password.
+
 * Creating more databases
 * Fully mobile responsivity
 * Material design
