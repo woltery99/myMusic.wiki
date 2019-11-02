@@ -31,6 +31,10 @@ _All rights reserved to the respective artists and parties. Support the artists.
 
 ![pic](https://media.giphy.com/media/VhcFrMki8F7qX5HYlj/giphy.gif)
 
+### Mobile view
+
+![mobile](https://media.giphy.com/media/YOSl2AjYwBX9lFKUtv/giphy.gif)
+
 ### Added an audio bar!!! It shows the progress, the full and the current time! 🔥🔥🔥 
 ![audiobar](https://media.giphy.com/media/ZD2KmqGC77DbOyfPlo/giphy.gif)
 
