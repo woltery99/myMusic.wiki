@@ -55,6 +55,8 @@ _All rights reserved to the respective artists and parties. Support the artists.
 *  Added protection againts escape characters into the input fields.
 *  Used prepared statements
 *  If you forgot your password, the app will send you an email to your email address, with your password.
+*  Admin page with authentication, using headers. In the admin page you can delete from the database.
+
 
 
 ## In the future, I want to add
@@ -62,7 +64,7 @@ _All rights reserved to the respective artists and parties. Support the artists.
 * Creating more databases
 * Fully mobile responsivity
 * Material design
-* Admin page with authentication, using headers. In the admin page you can delete from the database.
-  Also, when a user uploads a music, a moderator will have to approve it. (me)
+* When a user uploads a music, a moderator will have to approve it. (me)
+* Defending againts SQL injections! 
 
 ***
