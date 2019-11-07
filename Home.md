@@ -35,6 +35,10 @@ _All rights reserved to the respective artists and parties. Support the artists.
 
 ![mobile](https://media.giphy.com/media/YOSl2AjYwBX9lFKUtv/giphy.gif)
 
+### ADMIN view
+
+![](https://tcxtqq.sn.files.1drv.com/y4mt9qJxng1325p-m-xElRq2BVg9zXC5fnPpzbvCf71GIZ5fb4Kjugl8wY1ae8cKgCmUbcZAk2FjN7yeKKs0YS0PUrj9P8VPbGphdQrmHAzF7z1DJ93gOtws5qC-QKVlerlqc9Bz-6zrWX0jZJDgVm2olbbIYPxdE7BMqekXdcYVOQF9RuBQ4_H8inso3OA9mCwu7ymWPODdY4vxBGqF5-5jQ?width=1024&height=640&cropmode=none)
+
 ### Added an audio bar!!! It shows the progress, the full and the current time! 🔥🔥🔥 
 ![audiobar](https://media.giphy.com/media/ZD2KmqGC77DbOyfPlo/giphy.gif)
 
