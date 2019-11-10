@@ -70,6 +70,7 @@ _All rights reserved to the respective artists and parties. Support the artists.
 * Fully mobile responsivity
 * Material design
 * Write it in OOP PHP :( now its procedural
+* Hasing the passwords.
 * Defending againts SQL injections! 
 
 ***
