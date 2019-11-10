@@ -12,3 +12,7 @@ So I've spent a lot of time designin it, I've created it in inVision Studio / Sk
 The first prototype came out like this, I had only just the idea.
 
 ![firstproto](https://t1daia.sn.files.1drv.com/y4mgv3obylDWjwP816HdArxIUFnmxvjq7qYMwDACcBTESVPH9stf6-pkf8OQ-iy2-E9jAheIuOeKO7160hCVJ59fqOiIUtxtpPHUFU5YfUAoKd3nXAXFHyeE11itdDoG7p8NOaBLlOiiO6pDAUfUNfLokZLSRgN8x5IGdaOZVsgkYUebd-t6jDPDADqCeKjc3KiNgAf53ElzcEnKXdP48fmtA?width=1440&height=1024&cropmode=none)
+
+# Prototype usecase, this was the idea.
+
+![adasd](https://u1ejkg.sn.files.1drv.com/y4mo27fAJwnNHnIrcJavR-MqrpGInodyRMaF5ohMEORdm7Ee4pQt9x1bjpAuRTj2zUW64UlKUV0R7mrpHHcdqza9fc5w-HtO4dUrkhdm2jJvIDPAw93moXI1C1Udq9Rf7C7YB22M-Zi1CNTgLxE2T4PhSiJwiqwX1KI2Lml0DCeRUFg-X0jd4JzpJD-Q6_WUW6AkmbUX6BRB2kvDmoauOhjfQ?width=1440&height=1024&cropmode=none)
