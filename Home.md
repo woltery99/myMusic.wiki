@@ -61,7 +61,7 @@ _All rights reserved to the respective artists and parties. Support the artists.
 *  If you forgot your password, the app will send you an email to your email address, with your password.
 *  Admin page with authentication, using headers. In the admin page you can delete from the database.
 *  When a user uploads a music, a moderator will have to approve it. (me)
-*  Hasing the passwords. It is using SHA-1 
+*  Hasing the passwords. It is using SHA-1 (Converting your password to a 40 char string.)
 
 
 
