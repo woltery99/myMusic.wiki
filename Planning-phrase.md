@@ -16,3 +16,7 @@ The first prototype came out like this, I had only just the idea.
 # Prototype usecase, this was the idea.
 
 ![adasd](https://u1ejkg.sn.files.1drv.com/y4mo27fAJwnNHnIrcJavR-MqrpGInodyRMaF5ohMEORdm7Ee4pQt9x1bjpAuRTj2zUW64UlKUV0R7mrpHHcdqza9fc5w-HtO4dUrkhdm2jJvIDPAw93moXI1C1Udq9Rf7C7YB22M-Zi1CNTgLxE2T4PhSiJwiqwX1KI2Lml0DCeRUFg-X0jd4JzpJD-Q6_WUW6AkmbUX6BRB2kvDmoauOhjfQ?width=1440&height=1024&cropmode=none)
+
+# Still prototype, had to make some changes, it is still not perfect.
+## User cases.
+![](https://iiozew.sn.files.1drv.com/y4mcsLjBqAB8PqQXT3cWa_yiX9nMfW3N7R0itV01guwzBeJTBULT458KX4NAF_mvxp1ca_VyP3CHKVLmdUeeQfSaZFbFrBBWp10p28ZvGux-hoOnjYHad8dQbWbNjO6Gxs-V8D3DbAum8lG_Xs58qUnzYNTIUcKKf4pip2cmWdInHT3SQ776Tm3q2I_C1PNQ1lhGh5n1kA8y_nCma46eP7oSg?width=1440&height=1024&cropmode=none)
