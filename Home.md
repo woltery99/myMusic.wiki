@@ -39,6 +39,9 @@ _All rights reserved to the respective artists and parties. Support the artists.
 
 Admin view needs http authentication
 
+
+![admin new ](https://isozew.sn.files.1drv.com/y4mrj_437JCCr6sX1gpGDMUXEN2SdLtXwl_firfRtqg7MXUP6-I3cTbwhZPP8CBgUAQ8TdkCo9CjX7mZhw4dxHRUNUiUf_pI16Y-tccoDvi3W9GdFW4rc8e4_HSewQhX2ihCkHw8o-yOmdFu2Ofk4DZ_4-mRlcAQnVAkaO_qyAW6rL-TfHenpRz1WteA4Pz-oxV0LGE05j-mCgkQLUnNL5ELA?width=1024&height=576&cropmode=none)
+
 ![](https://tcxtqq.sn.files.1drv.com/y4mt9qJxng1325p-m-xElRq2BVg9zXC5fnPpzbvCf71GIZ5fb4Kjugl8wY1ae8cKgCmUbcZAk2FjN7yeKKs0YS0PUrj9P8VPbGphdQrmHAzF7z1DJ93gOtws5qC-QKVlerlqc9Bz-6zrWX0jZJDgVm2olbbIYPxdE7BMqekXdcYVOQF9RuBQ4_H8inso3OA9mCwu7ymWPODdY4vxBGqF5-5jQ?width=1024&height=640&cropmode=none)
 
 ### Added an audio bar!!! It shows the progress, the full and the current time! 🔥🔥🔥 
