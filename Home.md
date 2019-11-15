@@ -31,6 +31,11 @@ _All rights reserved to the respective artists and parties. Support the artists.
 
 ![pic](https://media.giphy.com/media/VhcFrMki8F7qX5HYlj/giphy.gif)
 
+**updated main section**
+
+![](https://media.giphy.com/media/YOwjzD4yH9HLJ9KFo6/giphy.gif)
+
+
 ### Mobile view
 
 ![mobile](https://media.giphy.com/media/YOSl2AjYwBX9lFKUtv/giphy.gif)
@@ -77,4 +82,3 @@ Admin view needs http authentication
 * Write it in OOP PHP :( now its procedural
 * Defending againts SQL injections! 
 
-***
