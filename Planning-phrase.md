@@ -2,6 +2,8 @@
 
 It started by having a task for a school project. I had to make a web api
 
+I'm trying to document the process it takes as much as I can.
+
 I 've spent weeks just on thinking about what project should I make? 
 Should I make a webshop? Nah, Everybody would make one of those.
 
