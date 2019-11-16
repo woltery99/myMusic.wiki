@@ -43,3 +43,34 @@ _sorry about the bad indenting, git's fault_
 
 6. If it is all fine, I will let the user to go to the welcome page of the web application.
 7. If there's no match, I redirect the user to a page saying the credentials are not good.
+
+## Getting the songs from the database and displaying them.
+
+1. First thing to start the session. (very important, because without it, I'm not able to access the session variables where the user's data is stored)
+2. I'm connecting to the database, I'm requiring my config.php file, where the credentials are and the connection is made.
+`require_once('config.php');`
+
+3. I have a html layout, where I simply insert a SQL query, for example :
+
+`<?php $sql = "SELECT * FROM songs WHERE `genre` = 'Alternatív'  AND  approved = 1";`
+
+this query is just getting all the info from the songs where genre is alternativ, but only if it is approved. (more about it in the admin section) 
+
+4. I store the results in a variable, and I'm gonna fetch the associative array of it.
+5. I'm echoing out the infos, inside a while cycle.
+
+`<h2 class="nameButton"><?php echo $row['artist'];?></h2>
+              <h4><?php echo $row['name']; ?></h4>
+              <h2>Feltöltötte:  <?php echo $row['uploadedby']; ?></h4`
+
+( I do this for every genre, manually writing the genre ) 
+### Where do I store the music? 
+I store it locally on the MAMP server. I'm storing only the path in the database 👍 
+### How can I access the music?
+Well I had to tweak it with Jquery, it was not easy. Breathly, all I did was echoing out the filename (from the database) -> than on a button click, I'm going to search for that a tag's REF attribute., I store it in a variable, and pass it to the player's source attribute. It is the same way I can display the album cover in the player. (Little hacky, but I could not figure it out in another way 👎 )
+
+`        var src = $(this).parent().find('a').attr('href');  
+`
+
+`        var k = $("#myaudio").attr("src", src);
+`
