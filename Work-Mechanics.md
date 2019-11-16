@@ -40,5 +40,5 @@ First things first, I created a database for the application, it contains the ma
             $_SESSION['bio'] = $bio;`
 
 _sorry about the bad indenting, git's fault_
-
-6. If there's no match, I redirect the user to a page saying the credentials are not good.
+6. If it is all fine, I will let the user to go to the welcome page of the web application.
+7. If there's no match, I redirect the user to a page saying the credentials are not good.
