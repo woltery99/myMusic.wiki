@@ -65,7 +65,7 @@ this query is just getting all the info from the songs where genre is alternativ
 
 ( I do this for every genre, manually writing the genre ) 
 ### Where do I store the music? 
-I store it locally on the MAMP server. I'm storing only the path in the database 👍 
+I store it locally on the MAMP server. I'm storing only the path in the database (varchar) 👍 
 ### How can I access the music?
 Well I had to tweak it with Jquery, it was not easy. Breathly, all I did was echoing out the filename (from the database) -> than on a button click, I'm going to search for that a tag's REF attribute., I store it in a variable, and pass it to the player's source attribute. It is the same way I can display the album cover in the player. (Little hacky, but I could not figure it out in another way 👎 )
 
