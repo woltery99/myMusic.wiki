@@ -2,8 +2,6 @@
 
 ###  In this section, I will try to explain how things work in my web app. It is a great opportunity to sharpen my writing skills, practising english, and writing some kind of documentation, which will be handy in the future.
 
-***
-
 ## Logging users in:
 
 First things first, I created a database for the application, it contains the main datas of the user, and the songs etc.
@@ -44,6 +42,43 @@ _sorry about the bad indenting, git's fault_
 6. If it is all fine, I will let the user to go to the welcome page of the web application.
 7. If there's no match, I redirect the user to a page saying the credentials are not good.
 
+## Registrate users:
+
+I first created the login screen, just to make tests with that. I created a form in the index page, what will ask for a username, email, and password. 
+
+Before I send the data with the script to the database, I have to check if everything is fine with those datas.
+So I used vanilla Javascript for validating those inputs. 
+I created 3 functions,
+ 
+function checkUsername() will check if 
+
+* The username is NOT null,
+* The username is more than 10 characters
+
+function checkPassword() will check if 
+
+* The password is not empty,
+* The password is more than x characters
+
+function checkEmail() will check if 
+
+* The email is not empty,
+* The email is a valid email
+
+functionValidate() will check if the other three functions returned true -> if it returned true, it will become true -> if this function returns as true, it will let submit the form to the PHP. 
+
+Ok, so the action is POST, did not want to use GET method because the security. 
+I stored the credentials in a variable, filtered the escape strings. 
+If every cred. is set, than we create that database connection, and insert the data into the database.
+
+`$sql = "INSERT INTO $dbname (felhnev, jelszo, email) values ('$username', SHA('$password'), '$email')";`
+
+I'm using the old  **SHA() hashing** function built inside MYSQL, not inside PHP. This is a SHA-1 function, means it will produce a _160 bit hash value_, typically rendered as a hexadecimal number, **40 digits long**.
+This is a little bit over dated, but it will work just fine in my project.
+
+For sending emails, I'm using PHP mailers which will send an email to the user if the registration was successful.
+If everything went fine, the user is **redirected** to the login screen.
+
 ## Getting the songs from the database and displaying them.
 
 1. First thing to start the session. (very important, because without it, I'm not able to access the session variables where the user's data is stored)
@@ -74,3 +109,5 @@ Well I had to tweak it with Jquery, it was not easy. Breathly, all I did was ech
 
 `        var k = $("#myaudio").attr("src", src);
 `
+
+
