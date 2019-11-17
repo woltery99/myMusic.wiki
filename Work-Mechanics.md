@@ -110,4 +110,35 @@ Well I had to tweak it with Jquery, it was not easy. Breathly, all I did was ech
 `        var k = $("#myaudio").attr("src", src);
 `
 
+### Uploading music 
+On the profile page, you have the opportunity to upload music.
+You will have to fill
+* The name of the music
+* The artist of the music
+* Choose a genre from the given options
+* Upload a cover image
+* Upload the music file (mp3)
+Than, on submit - running the php script where I will:
+Create the database connection at first,
+Checking if all inputs are filled out correctly,
+Store the POST variables, escaping the strings,
+I run a swich, what will give the chosen genre.
+I make the target variable, which will store the path to the music folder in my server,
+Same thing for albumcover img.
+Now for the query, I used prepared statements, which will make it harder to make an SQL injection of sorts.
 
+`if(move_uploaded_file($_FILES['musicUpLoad']['tmp_name'],$target) && (move_uploaded_file($_FILES['albumUpload']['tmp_name'],$targetForAlbum))) {
+    $sql = "INSERT INTO songs (artist, name, genre, filename, covername, uploadedby, approved) VALUES (?, ?, ?, ?, ?, ?,?)";
+    $stmt = mysqli_stmt_init($link);
+    $approveStartValue = 0;
+    if(!mysqli_stmt_prepare($stmt,$sql)){
+        echo "SQL statement Failed";
+    }
+    else{
+        mysqli_stmt_bind_param($stmt, "sssssss",$a,$mn,$g,$mfn,$c,$u,$approveStartValue);
+        mysqli_stmt_execute($stmt);
+        $result = mysqli_stmt_get_result($stmt);
+    }
+    header("Location: welcome.php");`
+
+I also gave it a approvestarting value of 0, which means, that the admin will have to set it to 1, meaning it can be shown in the main page.
