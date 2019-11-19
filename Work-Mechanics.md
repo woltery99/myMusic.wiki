@@ -142,3 +142,27 @@ Now for the query, I used prepared statements, which will make it harder to make
     header("Location: welcome.php");`
 
 I also gave it a approvestarting value of 0, which means, that the admin will have to set it to 1, meaning it can be shown in the main page.
+
+### Uploading profile picture:
+The concept is almost the same with the music upload.
+I create the db connection,
+Check if file and form was submitted,
+Set the name of the file to lowercase, and trim it ( I will need to access it, in the background of a div -> need to be trimmed.),
+I set the target,
+
+`if(move_uploaded_file($_FILES['profile_image']['tmp_name'],$target)){`
+    `$sql = "UPDATE felhasznalo SET profile_image = '$profileImageName' WHERE id='$id'";`
+    `if(mysqli_query($link,$sql)){`
+        `echo "<script> alert('Sikeres feltöltés, jelentkezz be újra hogy megtekints az új profilképedet.')</script>."; `
+        `header("Refresh:0 url=profile.php");`
+
+    `}`
+    `else{`
+        `echo "<script> alert('Sikertelen)</script>.";`
+    `}`
+`}else{`
+    `echo "<script> alert('Failed upload.')</script>";     `
+    `header("Location: profile.php");`
+
+`}`
+
